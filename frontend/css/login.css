@@ -1,0 +1,9 @@
+/* ================= LOGIN PAGE (extends global) ================= */
+
+.card {
+    width: 400px;
+}
+
+.card .btn-primary {
+    width: 100%;
+}

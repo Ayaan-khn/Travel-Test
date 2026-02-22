@@ -1,0 +1,22 @@
+/* ================= MAIN PAGE (extends global) ================= */
+
+.main-card {
+    padding: 60px 50px;
+    width: 420px;
+    text-align: center;
+}
+
+.brand-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.button-group .btn-primary {
+    width: auto;
+}
